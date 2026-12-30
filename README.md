@@ -1,32 +1,55 @@
-# React + TypeScript + Vite
+# Support Ticket Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A beginner-friendly Support Ticket Dashboard built with **React**, **TypeScript**, **Vite**, **CSS**, and the **Fetch API**.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Displays 10 fictional customer support tickets loaded from a local JSON file (`src/data/tickets.json`)
+- Summary KPI cards:
+  - Total Tickets
+  - Open Tickets
+  - Resolved Tickets
+  - High Priority Tickets
+- Search tickets by customer name or subject
+- Filter by category (`Account`, `Billing`, `Technical`), priority (`High`, `Medium`, `Low`), and status (`Open`, `In Progress`, `Resolved`)
+- Sidebar quick-view navigation with live ticket counts
+- Loading spinner, error handling with retry button, and empty-state message
+- Responsive layout with clear status and priority badges
 
-## React Compiler
+## Project Structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```text
+src/
+├── components/
+│   ├── Dashboard.tsx
+│   ├── Filters.tsx
+│   ├── SummaryCards.tsx
+│   └── TicketTable.tsx
+├── data/
+│   └── tickets.json
+├── types/
+│   └── Ticket.ts
+├── App.css
+├── App.tsx
+├── index.css
+└── main.tsx
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+```
+
+Open the local URL shown in your terminal (usually `http://localhost:5173/`).
+
+## Available Scripts
+
+- `npm run dev` — Start the Vite development server
+- `npm run build` — Type-check and build for production (`dist/`)
+- `npm run preview` — Preview the production build locally
+- `npm run lint` — Run Oxlint checks
