@@ -1,0 +1,93 @@
+[
+  {
+    "id": "TKT-1001",
+    "customerName": "Aarav Sharma",
+    "subject": "Unable to log in after password reset",
+    "category": "Account",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2026-12-29"
+  },
+  {
+    "id": "TKT-1002",
+    "customerName": "Maya Patel",
+    "subject": "Charged twice for monthly subscription",
+    "category": "Billing",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2026-12-28"
+  },
+  {
+    "id": "TKT-1003",
+    "customerName": "Liam O'Connor",
+    "subject": "Dashboard charts not loading on Safari",
+    "category": "Technical",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2026-12-28"
+  },
+  {
+    "id": "TKT-1004",
+    "customerName": "Priya Nair",
+    "subject": "Need invoice PDF for November billing",
+    "category": "Billing",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2026-12-26"
+  },
+  {
+    "id": "TKT-1005",
+    "customerName": "Noah Williams",
+    "subject": "Two-factor authentication code not arriving",
+    "category": "Account",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2026-12-25"
+  },
+  {
+    "id": "TKT-1006",
+    "customerName": "Sofia Martinez",
+    "subject": "File upload fails for PDFs over 5 MB",
+    "category": "Technical",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2026-12-24"
+  },
+  {
+    "id": "TKT-1007",
+    "customerName": "Rohan Verma",
+    "subject": "Request to update company billing email",
+    "category": "Billing",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2026-12-22"
+  },
+  {
+    "id": "TKT-1008",
+    "customerName": "Emily Chen",
+    "subject": "Exported CSV file shows garbled characters",
+    "category": "Technical",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2026-12-21"
+  },
+  {
+    "id": "TKT-1009",
+    "customerName": "Daniel Kim",
+    "subject": "How to add a new team member to workspace",
+    "category": "Account",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "TKT-1010",
+    "customerName": "Ananya Iyer",
+    "subject": "API webhook retries are delayed by 15 minutes",
+    "category": "Technical",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2026-12-18"
+  }
+]
+
